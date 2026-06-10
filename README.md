@@ -1,6 +1,6 @@
 # Web Portfolio
 
-Sebuah website portofolio pribadi yang dirancang menggunakan HTML dan CSS murni. Website ini menampilkan antarmuka yang modern, responsif, dan interaktif untuk memberikan informasi terkait profil, hobi, keahlian, riwayat pendidikan, dan kontak.
+Sebuah website portofolio pribadi yang dirancang menggunakan HTML dan CSS murni. Website ini menampilkan antarmuka yang modern, responsif, dan interaktif untuk memberikan informasi terkait profil, hobi, keahlian, riwayat pendidikan, dan kontak. Website ini di buat untuk memenuhi tugas Pemmrograman Web 2 Oleh Buk : **Cut Alna Fadhilla, S.Kom., M.Sc** dan Asisten Dosen Bang : **M Rifki Aulia P**
 
 ## 🚀 Fitur Halaman
 
